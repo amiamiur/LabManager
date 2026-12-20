@@ -1,0 +1,46 @@
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.pch
+
+# Build directories
+build/
+cmake-build-*/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.suo
+
+# VS Code
+.vscode/
+
+# MinGW
+*.out
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE and editor backups
+*~
+*.swp
