@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 
 #include <string>
 #include <vector>
@@ -16,7 +16,9 @@ struct ProjectInfo {
     bool hasMainFunction = false;
 };
 
+/// Анализирует C++-проект в указанной папке.
 class ProjectAnalyzer {
 public:
+    /// Обходит папку рекурсивно и возвращает статистику по файлам.
     ProjectInfo analyze(const std::string& path);
 };

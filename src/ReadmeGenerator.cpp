@@ -6,7 +6,6 @@
 #include <chrono>
 #include <ctime>
 #include <iomanip>
-#include <algorithm>
 
 namespace fs = std::filesystem;
 
@@ -17,10 +16,10 @@ bool ReadmeGenerator::generate(
     const ProjectInfo& info
 ) {
     fs::path reportPath =
-        fs::path(outputPath) / "README.md";
+        fs::path(outputPath) / "LAB_REPORT.md";
 
     if (fs::exists(reportPath)) {
-        std::cout << "README.md already exists. Overwrite? (y/n): ";
+        std::cout << "LAB_REPORT.md already exists. Overwrite? (y/n): ";
 
         char answer;
         std::cin >> answer;
@@ -101,7 +100,7 @@ bool ReadmeGenerator::generate(
         return false;
     }
 
-    std::cout << "README.md generated successfully!\n";
+    std::cout << "LAB_REPORT.md generated successfully!\n";
 
     return true;
 }

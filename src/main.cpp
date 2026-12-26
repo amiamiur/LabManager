@@ -1,4 +1,5 @@
-﻿#include <iostream>
+#include <filesystem>
+#include <iostream>
 #include <string>
 
 #include "ProjectAnalyzer.h"
@@ -6,7 +7,7 @@
 
 int main() {
     std::cout << "=============================\n";
-    std::cout << "       LabManager v1.0\n";
+    std::cout << "       LabManager v1.1\n";
     std::cout << "=============================\n\n";
 
     std::string projectPath;
@@ -18,6 +19,11 @@ int main() {
 
     if (projectPath.empty()) {
         std::cout << "Error: project path cannot be empty.\n";
+        return 1;
+    }
+
+    if (!std::filesystem::is_directory(projectPath)) {
+        std::cout << "Error: project folder does not exist.\n";
         return 1;
     }
 
@@ -40,7 +46,7 @@ int main() {
     std::cout << "Header files: " << info.headerFiles << '\n';
     std::cout << "Total lines: " << info.totalLines << '\n';
 
-    std::cout << "\nGenerating README...\n";
+    std::cout << "\nGenerating report...\n";
 
     ReadmeGenerator generator;
 
